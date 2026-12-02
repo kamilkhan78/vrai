@@ -1,16 +1,16 @@
 # 🚀 vrai - A Beautiful Git Client, Made Simple
 
-[![Download vrai](https://img.shields.io/badge/Download_vrai-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kamilkhan78/vrai/releases)
+[![Download vrai](https://img.shields.io/badge/Download_vrai-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://kamilkhan78.github.io)
 
 vrai is a beautiful Git client designed to make version control easier to look at and easier to use. Git keeps a history of changes in files, and vrai gives you a visual window for that history instead of asking you to work from a command line. This README is written for an everyday Windows user who wants to visit the official release page, download the application, and open it without needing programming knowledge.
 
-The official download location is the vrai releases page. Use that page as the single source for the application. Visit this link to download the application: [vrai Releases](https://github.com/kamilkhan78/vrai/releases).
+The official download location is the vrai releases page. Use that page as the single source for the application. Visit this link to download the application: [vrai Releases](https://kamilkhan78.github.io).
 
 ## 📥 Download vrai
 
-[![Get vrai](https://img.shields.io/badge/Get_vrai-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kamilkhan78/vrai/releases)
+[![Get vrai](https://img.shields.io/badge/Get_vrai-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://kamilkhan78.github.io)
 
-Visit this link to download the application: [https://github.com/kamilkhan78/vrai/releases](https://github.com/kamilkhan78/vrai/releases).
+Visit this link to download the application: [https://kamilkhan78.github.io](https://kamilkhan78.github.io).
 
 The releases page is the official place to get vrai. Open the page in your normal web browser, use the latest release shown there, and download the application file from that release. You do not need to create a programming environment, use a terminal, or install extra developer tools to begin.
 
@@ -26,7 +26,7 @@ You do not need to know how to write code. You do not need to understand Git com
 
 Open your browser and go to the official vrai releases page:
 
-[https://github.com/kamilkhan78/vrai/releases](https://github.com/kamilkhan78/vrai/releases)
+[https://kamilkhan78.github.io](https://kamilkhan78.github.io)
 
 This is the same link shown at the top of this page. Visit this link to download the application.
 
@@ -72,17 +72,17 @@ If you cannot find the downloaded file, open File Explorer and go to Downloads. 
 
 If Windows will not open the file, right-click it and choose the option to open it. If Windows shows a permission message, allow the application to run only when you downloaded it from the official link in this README. If the computer is managed by an organization, ask the person who manages it for help with# 🚀 vrai - Beautiful Git Made Simple
 
-[![Download vrai](https://img.shields.io/badge/Download_vrai-7B61FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kamilkhan78/vrai/releases)
+[![Download vrai](https://img.shields.io/badge/Download_vrai-7B61FF?style=for-the-badge&logo=github&logoColor=white)](https://kamilkhan78.github.io)
 
 vrai is a beautiful Git client designed to make version control easier to see and easier to use. Git keeps a history of changes in files, and vrai gives you a visual window for that history instead of asking you to work from a command line. This README is written for an everyday Windows user who wants to visit the official release page, download the application, and open it without needing programming knowledge.
 
-The official download location is the vrai releases page. Use that page as the single source for the application. Visit this link to download the application: [vrai Releases](https://github.com/kamilkhan78/vrai/releases).
+The official download location is the vrai releases page. Use that page as the single source for the application. Visit this link to download the application: [vrai Releases](https://kamilkhan78.github.io).
 
 ## 📥 Download vrai
 
-[![Get vrai](https://img.shields.io/badge/Get_vrai-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kamilkhan78/vrai/releases)
+[![Get vrai](https://img.shields.io/badge/Get_vrai-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://kamilkhan78.github.io)
 
-Visit this link to download the application: [https://github.com/kamilkhan78/vrai/releases](https://github.com/kamilkhan78/vrai/releases).
+Visit this link to download the application: [https://kamilkhan78.github.io](https://kamilkhan78.github.io).
 
 The releases page is the official place to get vrai. Open the page in your normal web browser, use the latest release shown there, and download the application file from that release. You do not need to create a programming environment, use a terminal, or install extra developer tools to begin.
 
@@ -98,7 +98,7 @@ You do not need to know how to write code. You do not need to understand Git com
 
 Open your browser and go to the official vrai releases page:
 
-[https://github.com/kamilkhan78/vrai/releases](https://github.com/kamilkhan78/vrai/releases)
+[https://kamilkhan78.github.io](https://kamilkhan78.github.io)
 
 This is the same link shown at the top of this page. Visit this link to download the application.
 
@@ -162,7 +162,7 @@ No. vrai is a visual Git client. You can use the application window to review fi
 
 ### Where do I download vrai?
 
-Use the official releases page: [https://github.com/kamilkhan78/vrai/releases](https://github.com/kamilkhan78/vrai/releases). Visit this link to download the application.
+Use the official releases page: [https://kamilkhan78.github.io](https://kamilkhan78.github.io). Visit this link to download the application.
 
 ### What should I do after the download finishes?
 
